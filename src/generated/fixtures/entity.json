@@ -1,0 +1,34 @@
+[
+    {
+        "entity_name": "testing",
+        "description": null,
+        "fields": [
+            {
+                "field_name": "testing_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "customer_name",
+                "field_data_type": "CharacterString",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "testr",
+        "description": null,
+        "fields": [
+            {
+                "field_name": "testr_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "customer_name",
+                "field_data_type": "CharacterString",
+                "attributes": {}
+            }
+        ]
+    }
+]
